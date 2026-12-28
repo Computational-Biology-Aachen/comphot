@@ -18,7 +18,7 @@
     "@eslint/js": "^10.0.1",
     "@inlang/paraglide-js": "^2.29.3",
     "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/kit": "^3.7.0",
     "@sveltejs/load-config": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^26",
@@ -35,16 +35,16 @@
     "svelte-check": "^4.8.1",
     "typescript": "^6.0.2",
     "typescript-eslint": "^8.71.1",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@computational-biology-aachen/design": "github:Computational-Biology-Aachen/design",
     "@computational-biology-aachen/mxlweb-core": "github:Computational-Biology-Aachen/mxlweb-core",
     "@fortawesome/free-brands-svg-icons": ">=7.3.0",
     "@fortawesome/free-solid-svg-icons": ">=7.3.0",
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.4",
     "katex": "^0.19.0",
-    "marked": "^18.4.2",
+    "marked": "^18.4.4",
     "svelte-chartjs": "^4.0.1",
     "svelte-katex": "^0.2.0",
     "wat-compiler": "^1.1.1"
